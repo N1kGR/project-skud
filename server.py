@@ -11,9 +11,9 @@ DB_PATH = r"C:\skud\skud.db"
 HOST = "0.0.0.0"
 HTTP_PORT = 8080
 UDP_PORT = 8081
-API_KEY = "skud_secret_key_2026_xyz"
-HMAC_SECRET = b"hmac_super_secret_2026"  # Должен совпадать с secrets.py на ESP32
-ADMIN_PASSWORD = "admin123"
+API_KEY = "..."
+HMAC_SECRET = b"..."  # Должен совпадать с secrets.py на ESP32
+ADMIN_PASSWORD = "..."
 
 app = Flask(__name__)
 app.config["JSON_AS_ASCII"] = False
@@ -38,7 +38,7 @@ def init_db():
     cur.execute("SELECT COUNT(*) FROM students")
     if cur.fetchone()[0] == 0:
         test_data = [
-            ("04A1B2C3", "Иванов Иван", "5А"), ("04A1B2C4", "Петров Пётр", "5А"),
+            ("", "Иванов Иван", "5А"), ("04A1B2C4", "Петров Пётр", "5А"),
             ("04A1B2C5", "Сидорова Анна", "6Б"), ("04A1B2C6", "Кузнецов Максим", "6Б"),
             ("04A1B2C7", "Смирнова Оля", "7А"), ("04A1B2C8", "Волков Дима", "7А"),
             ("04A1B2C9", "Морозова Катя", "8В"), ("04A1B2CA", "Новиков Артём", "8В"),
