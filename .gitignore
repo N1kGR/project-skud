@@ -1,0 +1,8 @@
+secrets.py
+config.txt
+skud.db
+*.exe
+*.spec
+build/
+dist/
+построить/
