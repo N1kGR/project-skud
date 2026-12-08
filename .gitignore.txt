@@ -1,0 +1,18 @@
+# Секреты и пароли
+secrets.py
+config.txt
+
+# База данных (если там реальные данные учеников)
+skud.db
+
+# Служебные файлы Windows и Python
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+
+# Папки сборки (чтобы не заливать тонны мусора)
+build/
+dist/
+*.spec
+*.exe
